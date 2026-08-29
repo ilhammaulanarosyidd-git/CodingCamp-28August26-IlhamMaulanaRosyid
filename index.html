@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>To Do List Life Dashboard</title>
+  <!-- Pre-paint theme: must run BEFORE the stylesheet to avoid flash of wrong theme -->
+  <script>
+    (function () {
+      try {
+        var theme = localStorage.getItem('dashboard_theme');
+        document.body.dataset.theme = (theme === 'dark') ? 'dark' : 'light';
+      } catch (e) {
+        // localStorage unavailable (private browsing / security restriction) — fall back to light
+        document.body.dataset.theme = 'light';
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Header: Theme toggle control -->
+  <header id="site-header">
+    <div class="header-inner">
+      <h1 class="app-title">To Do List Life Dashboard</h1>
+      <button
+        id="theme-toggle"
+        class="btn-icon"
+        aria-label="Switch to dark mode"
+        type="button"
+      >
+        <span class="theme-icon" aria-hidden="true">🌙</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="dashboard">
+    <!-- Greeting Panel: time, date, greeting message, username -->
+    <section id="greeting" aria-label="Greeting panel">
+      <div id="time-display" aria-live="polite">--:--</div>
+      <div id="date-display"></div>
+      <div id="greeting-message" aria-live="polite"></div>
+      <div id="name-form-container">
+        <form id="name-form">
+          <input
+            type="text"
+            id="name-input"
+            maxlength="50"
+            placeholder="Enter your name"
+            aria-label="Your name"
+          />
+          <button type="submit" class="btn-primary">Save</button>
+          <button type="button" id="clear-name-btn" class="btn-secondary">Clear</button>
+        </form>
+        <div id="name-error" class="error-msg" role="alert" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Middle row: Focus Timer + Task Manager -->
+    <div id="middle-row">
+      <!-- Focus Timer: Pomodoro countdown -->
+      <section id="focus-timer" aria-label="Focus timer">
+        <h2 class="section-title">Focus Timer</h2>
+        <div id="timer-display" class="timer-display" aria-live="polite" aria-atomic="true">25:00</div>
+        <div id="timer-status" class="timer-status" role="status" aria-live="polite"></div>
+        <div class="timer-controls">
+          <button type="button" id="timer-start" class="btn-primary">Start</button>
+          <button type="button" id="timer-stop" class="btn-secondary">Stop</button>
+          <button type="button" id="timer-reset" class="btn-secondary">Reset</button>
+        </div>
+        <div class="timer-config">
+          <label for="timer-duration-input">Duration (minutes):</label>
+          <input
+            type="number"
+            id="timer-duration-input"
+            min="1"
+            max="120"
+            step="1"
+            placeholder="1–120"
+            aria-label="Pomodoro duration in minutes"
+          />
+          <button type="button" id="timer-duration-save" class="btn-primary">Set</button>
+          <span id="timer-duration-error" class="error-msg" role="alert" aria-live="assertive"></span>
+          <span id="timer-duration-success" class="success-msg" role="status" aria-live="polite"></span>
+        </div>
+      </section>
+
+      <!-- Task Manager: add, list, sort tasks -->
+      <section id="task-manager" aria-label="Task manager">
+        <h2 class="section-title">Tasks</h2>
+        <div class="task-add-form">
+          <input
+            type="text"
+            id="task-input"
+            maxlength="500"
+            placeholder="Add a new task…"
+            aria-label="New task title"
+          />
+          <button type="button" id="task-add-btn" class="btn-primary">Add</button>
+          <span id="task-add-error" class="error-msg" role="alert" aria-live="assertive"></span>
+        </div>
+        <div class="task-sort-bar">
+          <label for="task-sort-select">Sort:</label>
+          <select id="task-sort-select" aria-label="Sort tasks by">
+            <option value="az">A → Z</option>
+            <option value="za">Z → A</option>
+            <option value="incomplete-first">Incomplete first</option>
+            <option value="completed-first">Completed first</option>
+          </select>
+        </div>
+        <ul id="task-list" class="task-list" aria-label="Task list" aria-live="polite"></ul>
+        <p id="task-empty-msg" class="empty-msg" hidden>No tasks yet. Add one above!</p>
+      </section>
+    </div>
+
+    <!-- Quick Links: shortcut URL buttons -->
+    <section id="quick-links" aria-label="Quick links">
+      <h2 class="section-title">Quick Links</h2>
+      <div class="link-add-form">
+        <input
+          type="text"
+          id="link-label-input"
+          maxlength="100"
+          placeholder="Label"
+          aria-label="Link label"
+        />
+        <input
+          type="url"
+          id="link-url-input"
+          maxlength="2048"
+          placeholder="https://…"
+          aria-label="Link URL"
+        />
+        <button type="button" id="link-add-btn" class="btn-primary">Add Link</button>
+        <span id="link-add-error" class="error-msg" role="alert" aria-live="assertive"></span>
+      </div>
+      <div id="link-list" class="link-list" aria-label="Saved links"></div>
+      <p id="link-empty-msg" class="empty-msg" hidden>No links saved yet. Add one above!</p>
+    </section>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

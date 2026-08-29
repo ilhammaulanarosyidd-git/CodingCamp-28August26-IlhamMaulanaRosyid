@@ -1,0 +1,593 @@
+/* ============================================================
+   CSS Custom Properties — Light mode (default)
+   ============================================================ */
+:root {
+  --color-bg: #f8f9fa;
+  --color-surface: #ffffff;
+  --color-text-primary: #212529;
+  --color-text-secondary: #6c757d;
+  --color-accent: #4a90d9;
+  --color-border: #dee2e6;
+  --color-danger: #dc3545;
+  --color-success: #28a745;
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.12);
+  --transition-theme: background-color 100ms ease, color 100ms ease;
+
+  /* Spacing */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+
+  /* Border radius */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+
+  /* Typography */
+  --font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-size-base: 1rem;
+  --font-size-sm: 0.875rem;
+  --font-size-lg: 1.25rem;
+  --font-size-xl: 1.5rem;
+  --font-size-timer: 3rem;
+}
+
+/* ============================================================
+   CSS Custom Properties — Dark mode overrides
+   ============================================================ */
+[data-theme="dark"] {
+  --color-bg: #1a1d23;
+  --color-surface: #252830;
+  --color-text-primary: #e9ecef;
+  --color-text-secondary: #adb5bd;
+  --color-border: #373b44;
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.4);
+}
+
+/* ============================================================
+   Reset & Base
+   ============================================================ */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  font-family: var(--font-family);
+  font-size: var(--font-size-base);
+  background-color: var(--color-bg);
+  color: var(--color-text-primary);
+  transition: var(--transition-theme);
+  min-height: 100vh;
+  line-height: 1.5;
+}
+
+/* ============================================================
+   Header
+   ============================================================ */
+#site-header {
+  background-color: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+  box-shadow: var(--shadow-sm);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  transition: var(--transition-theme);
+}
+
+.header-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: var(--space-sm) var(--space-lg);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.app-title {
+  font-size: var(--font-size-xl);
+  font-weight: 700;
+  color: var(--color-accent);
+}
+
+/* ============================================================
+   Main Dashboard Layout — CSS Grid
+   Four rows: header (sticky) | greeting | middle (timer+tasks) | quick-links
+
+   +---------------------------+
+   |         HEADER            |  ThemeController toggle
+   +---------------------------+
+   |      GREETING PANEL       |  Time, date, greeting, name input
+   +----------+----------------+
+   |  FOCUS   |  TASK MANAGER  |  timer: 1fr  tasks: 2fr
+   |  TIMER   |                |
+   +----------+----------------+
+   |       QUICK LINKS         |
+   +---------------------------+
+   ============================================================ */
+#dashboard {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: var(--space-lg);
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: auto auto 1fr auto;
+  grid-template-areas:
+    "greeting"
+    "middle-row"
+    "quick-links";
+  gap: var(--space-lg);
+}
+
+#greeting    { grid-area: greeting; }
+#middle-row  { grid-area: middle-row; }
+#quick-links { grid-area: quick-links; }
+
+/* Middle row: Focus Timer + Task Manager side by side (1fr : 2fr) */
+#middle-row {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  grid-template-areas: "focus-timer task-manager";
+  gap: var(--space-lg);
+  align-items: start;
+}
+
+#focus-timer  { grid-area: focus-timer; }
+#task-manager { grid-area: task-manager; }
+
+/* ---- Responsive: single column below 768 px ---- */
+@media (max-width: 768px) {
+  #dashboard {
+    padding: var(--space-md);
+    gap: var(--space-md);
+  }
+
+  #middle-row {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "focus-timer"
+      "task-manager";
+    gap: var(--space-md);
+  }
+}
+
+/* ============================================================
+   Section Cards
+   ============================================================ */
+#greeting,
+#focus-timer,
+#task-manager,
+#quick-links {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-lg);
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition-theme);
+}
+
+.section-title {
+  font-size: var(--font-size-lg);
+  font-weight: 600;
+  color: var(--color-text-primary);
+  margin-bottom: var(--space-md);
+  border-bottom: 1px solid var(--color-border);
+  padding-bottom: var(--space-sm);
+}
+
+/* ============================================================
+   Greeting Panel
+   ============================================================ */
+#greeting {
+  text-align: center;
+}
+
+#greeting-time {
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--color-accent);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+#greeting-date {
+  font-size: var(--font-size-base);
+  color: var(--color-text-secondary);
+  margin-top: var(--space-xs);
+  margin-bottom: var(--space-sm);
+}
+
+#greeting-message {
+  font-size: var(--font-size-xl);
+  font-weight: 600;
+  color: var(--color-text-primary);
+  margin-bottom: var(--space-md);
+}
+
+#greeting-name-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  align-items: center;
+  justify-content: center;
+}
+
+/* ============================================================
+   Focus Timer
+   ============================================================ */
+#focus-timer {
+  text-align: center;
+}
+
+.timer-display {
+  font-size: var(--font-size-timer);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--color-accent);
+  letter-spacing: 0.05em;
+  margin: var(--space-md) 0 var(--space-sm);
+}
+
+.timer-status {
+  font-size: var(--font-size-sm);
+  color: var(--color-success);
+  min-height: 1.25rem;
+  margin-bottom: var(--space-sm);
+  font-weight: 500;
+}
+
+.timer-controls {
+  display: flex;
+  gap: var(--space-sm);
+  justify-content: center;
+  margin-bottom: var(--space-md);
+}
+
+/* Timer running state — subtle left border pulse to indicate activity */
+#focus-timer.is-running {
+  border-left: 3px solid var(--color-accent);
+}
+
+/* Timer complete state — accent text on the display + faint success border */
+#focus-timer.is-complete {
+  border-left: 3px solid var(--color-success);
+}
+
+#focus-timer.is-complete .timer-display {
+  color: var(--color-success);
+}
+
+.timer-config {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  align-items: center;
+  justify-content: center;
+  padding-top: var(--space-sm);
+  border-top: 1px solid var(--color-border);
+}
+
+.timer-config label {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+}
+
+/* ============================================================
+   Task Manager
+   ============================================================ */
+.task-add-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-md);
+  align-items: flex-start;
+}
+
+.task-add-form input[type="text"] {
+  flex: 1;
+  min-width: 0;
+}
+
+.task-sort-bar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-md);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+}
+
+.task-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: var(--space-sm) var(--space-md);
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  transition: var(--transition-theme);
+}
+
+.task-item.completed .task-title {
+  text-decoration: line-through;
+  color: var(--color-text-secondary);
+}
+
+.task-checkbox {
+  width: 1.1rem;
+  height: 1.1rem;
+  cursor: pointer;
+  accent-color: var(--color-accent);
+  flex-shrink: 0;
+}
+
+.task-title {
+  flex: 1;
+  font-size: var(--font-size-base);
+  word-break: break-word;
+}
+
+.task-edit-input {
+  flex: 1;
+  font-size: var(--font-size-base);
+}
+
+.task-actions {
+  display: flex;
+  gap: var(--space-xs);
+  flex-shrink: 0;
+}
+
+.task-edit-error {
+  display: block;
+  font-size: var(--font-size-sm);
+  color: var(--color-danger);
+  margin-top: var(--space-xs);
+  width: 100%;
+}
+
+/* ============================================================
+   Quick Links
+   ============================================================ */
+.link-add-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-md);
+  align-items: flex-start;
+}
+
+.link-add-form input {
+  flex: 1;
+  min-width: 120px;
+}
+
+.link-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+}
+
+.link-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+}
+
+.link-btn {
+  padding: var(--space-sm) var(--space-md);
+  background-color: var(--color-accent);
+  color: #ffffff;
+  border: none;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  max-width: 200px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  transition: opacity 150ms ease;
+}
+
+.link-btn:hover:not(:disabled) {
+  opacity: 0.85;
+}
+
+.link-btn:disabled {
+  background-color: var(--color-border);
+  color: var(--color-text-secondary);
+  cursor: not-allowed;
+}
+
+.link-btn.invalid::after {
+  content: ' ⚠';
+}
+
+.link-delete-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--color-danger);
+  font-size: var(--font-size-sm);
+  padding: var(--space-xs);
+  border-radius: var(--radius-sm);
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.link-delete-btn:hover {
+  background-color: var(--color-danger);
+  color: #ffffff;
+}
+
+/* ============================================================
+   Form Controls
+   ============================================================ */
+input[type="text"],
+input[type="url"],
+input[type="number"],
+select {
+  background-color: var(--color-bg);
+  color: var(--color-text-primary);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: var(--space-sm) var(--space-md);
+  font-size: var(--font-size-base);
+  font-family: var(--font-family);
+  transition: border-color 150ms ease, var(--transition-theme);
+  outline: none;
+}
+
+input[type="text"]:focus,
+input[type="url"]:focus,
+input[type="number"]:focus,
+select:focus {
+  border-color: var(--color-accent);
+  box-shadow: 0 0 0 2px rgba(74, 144, 217, 0.25);
+}
+
+input[type="number"] {
+  width: 5rem;
+}
+
+/* ============================================================
+   Buttons
+   ============================================================ */
+.btn-primary {
+  background-color: var(--color-accent);
+  color: #ffffff;
+  border: none;
+  border-radius: var(--radius-sm);
+  padding: var(--space-sm) var(--space-md);
+  font-size: var(--font-size-base);
+  font-family: var(--font-family);
+  font-weight: 500;
+  cursor: pointer;
+  transition: opacity 150ms ease;
+  white-space: nowrap;
+}
+
+.btn-primary:hover {
+  opacity: 0.85;
+}
+
+.btn-primary:active {
+  opacity: 0.7;
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: var(--color-text-primary);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: var(--space-sm) var(--space-md);
+  font-size: var(--font-size-base);
+  font-family: var(--font-family);
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 150ms ease, var(--transition-theme);
+  white-space: nowrap;
+}
+
+.btn-secondary:hover {
+  background-color: var(--color-border);
+}
+
+.btn-icon {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1.25rem;
+  padding: var(--space-xs);
+  border-radius: var(--radius-sm);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text-primary);
+  transition: background-color 150ms ease;
+}
+
+.btn-icon:hover {
+  background-color: var(--color-border);
+}
+
+/* Small icon buttons used in task rows */
+.btn-sm {
+  background-color: transparent;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: var(--space-xs) var(--space-sm);
+  font-size: var(--font-size-sm);
+  font-family: var(--font-family);
+  cursor: pointer;
+  color: var(--color-text-secondary);
+  transition: background-color 150ms ease, color 150ms ease;
+}
+
+.btn-sm:hover {
+  background-color: var(--color-accent);
+  color: #ffffff;
+  border-color: var(--color-accent);
+}
+
+.btn-sm.danger:hover {
+  background-color: var(--color-danger);
+  border-color: var(--color-danger);
+  color: #ffffff;
+}
+
+/* ============================================================
+   Feedback Messages
+   ============================================================ */
+.error-msg {
+  font-size: var(--font-size-sm);
+  color: var(--color-danger);
+  width: 100%;
+  min-height: 1.25rem;
+  display: block;
+}
+
+.success-msg {
+  font-size: var(--font-size-sm);
+  color: var(--color-success);
+  width: 100%;
+  min-height: 1.25rem;
+  display: block;
+}
+
+.empty-msg {
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-sm);
+  text-align: center;
+  padding: var(--space-md) 0;
+}
+
+/* ============================================================
+   Accessibility: focus-visible ring
+   ============================================================ */
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
