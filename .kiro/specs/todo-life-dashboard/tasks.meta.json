@@ -1,0 +1,361 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Create the three project files: `index.html`, `css/styles.css`, and `js/app.js`": [
+      {
+        "executionId": "0ed3dbdc-cd27-434b-975c-da47e99c4a27",
+        "chatSessionId": "sess_c9126b9c-4f6d-4a9d-a234-9a7a1d7a6260",
+        "timestamp": 1787925823626
+      },
+      {
+        "executionId": "0ed3dbdc-cd27-434b-975c-da47e99c4a27",
+        "chatSessionId": "sess_c9126b9c-4f6d-4a9d-a234-9a7a1d7a6260",
+        "timestamp": 1787925837978
+      }
+    ],
+    "1.2 Add CSS layout and base responsive styles": [
+      {
+        "executionId": "0ed3dbdc-cd27-434b-975c-da47e99c4a27",
+        "chatSessionId": "sess_c9126b9c-4f6d-4a9d-a234-9a7a1d7a6260",
+        "timestamp": 1787925823871
+      },
+      {
+        "executionId": "0ed3dbdc-cd27-434b-975c-da47e99c4a27",
+        "chatSessionId": "sess_c9126b9c-4f6d-4a9d-a234-9a7a1d7a6260",
+        "timestamp": 1787925838667
+      }
+    ],
+    "2.1 Implement `StorageManager.isAvailable()`, `get()`, `set()`, and `remove()`": [
+      {
+        "executionId": "0ed3dbdc-cd27-434b-975c-da47e99c4a27",
+        "chatSessionId": "sess_c9126b9c-4f6d-4a9d-a234-9a7a1d7a6260",
+        "timestamp": 1787925823958
+      },
+      {
+        "executionId": "b094a039-01e3-4d7b-87d4-483b0ead435e",
+        "chatSessionId": "sess_d6aac19b-4efe-431a-8fa7-309b3dbb50ac",
+        "timestamp": 1787953916311
+      },
+      {
+        "executionId": "b094a039-01e3-4d7b-87d4-483b0ead435e",
+        "chatSessionId": "sess_d6aac19b-4efe-431a-8fa7-309b3dbb50ac",
+        "timestamp": 1787954022302
+      }
+    ],
+    "3.1 Implement `ThemeController.applyThemeBeforePaint()` inline head script": [
+      {
+        "executionId": "0ed3dbdc-cd27-434b-975c-da47e99c4a27",
+        "chatSessionId": "sess_c9126b9c-4f6d-4a9d-a234-9a7a1d7a6260",
+        "timestamp": 1787925824045
+      },
+      {
+        "executionId": "b094a039-01e3-4d7b-87d4-483b0ead435e",
+        "chatSessionId": "sess_d6aac19b-4efe-431a-8fa7-309b3dbb50ac",
+        "timestamp": 1787954035561
+      },
+      {
+        "executionId": "b094a039-01e3-4d7b-87d4-483b0ead435e",
+        "chatSessionId": "sess_d6aac19b-4efe-431a-8fa7-309b3dbb50ac",
+        "timestamp": 1787954134369
+      }
+    ],
+    "3.2 Implement `ThemeController.init()`, `toggle()`, and `getActive()`": [
+      {
+        "executionId": "0ed3dbdc-cd27-434b-975c-da47e99c4a27",
+        "chatSessionId": "sess_c9126b9c-4f6d-4a9d-a234-9a7a1d7a6260",
+        "timestamp": 1787925824109
+      },
+      {
+        "executionId": "b094a039-01e3-4d7b-87d4-483b0ead435e",
+        "chatSessionId": "sess_d6aac19b-4efe-431a-8fa7-309b3dbb50ac",
+        "timestamp": 1787954168927
+      },
+      {
+        "executionId": "b094a039-01e3-4d7b-87d4-483b0ead435e",
+        "chatSessionId": "sess_d6aac19b-4efe-431a-8fa7-309b3dbb50ac",
+        "timestamp": 1787954398249
+      }
+    ],
+    "4.1 Implement `getGreetingPeriod(hour)` pure function and `GreetingPanel.renderTime()` / `renderDate()`": [
+      {
+        "executionId": "0ed3dbdc-cd27-434b-975c-da47e99c4a27",
+        "chatSessionId": "sess_c9126b9c-4f6d-4a9d-a234-9a7a1d7a6260",
+        "timestamp": 1787925824192
+      },
+      {
+        "executionId": "b094a039-01e3-4d7b-87d4-483b0ead435e",
+        "chatSessionId": "sess_d6aac19b-4efe-431a-8fa7-309b3dbb50ac",
+        "timestamp": 1787954170476
+      },
+      {
+        "executionId": "b094a039-01e3-4d7b-87d4-483b0ead435e",
+        "chatSessionId": "sess_d6aac19b-4efe-431a-8fa7-309b3dbb50ac",
+        "timestamp": 1787954399791
+      }
+    ],
+    "4.3 Implement `GreetingPanel.renderGreeting()`, `saveName()`, `clearName()`, and `startClock()`": [
+      {
+        "executionId": "0ed3dbdc-cd27-434b-975c-da47e99c4a27",
+        "chatSessionId": "sess_c9126b9c-4f6d-4a9d-a234-9a7a1d7a6260",
+        "timestamp": 1787925824258
+      },
+      {
+        "executionId": "b094a039-01e3-4d7b-87d4-483b0ead435e",
+        "chatSessionId": "sess_d6aac19b-4efe-431a-8fa7-309b3dbb50ac",
+        "timestamp": 1787954407600
+      },
+      {
+        "executionId": "b094a039-01e3-4d7b-87d4-483b0ead435e",
+        "chatSessionId": "sess_d6aac19b-4efe-431a-8fa7-309b3dbb50ac",
+        "timestamp": 1787954544398
+      }
+    ],
+    "5. Checkpoint — StorageManager, ThemeController, GreetingPanel": [
+      {
+        "executionId": "0ed3dbdc-cd27-434b-975c-da47e99c4a27",
+        "chatSessionId": "sess_c9126b9c-4f6d-4a9d-a234-9a7a1d7a6260",
+        "timestamp": 1787925824311
+      },
+      {
+        "executionId": "b094a039-01e3-4d7b-87d4-483b0ead435e",
+        "chatSessionId": "sess_d6aac19b-4efe-431a-8fa7-309b3dbb50ac",
+        "timestamp": 1787954552719
+      },
+      {
+        "executionId": "b094a039-01e3-4d7b-87d4-483b0ead435e",
+        "chatSessionId": "sess_d6aac19b-4efe-431a-8fa7-309b3dbb50ac",
+        "timestamp": 1787954688133
+      }
+    ],
+    "6.1 Implement `FocusTimer._formatTime(seconds)` and in-memory state initialization": [
+      {
+        "executionId": "0ed3dbdc-cd27-434b-975c-da47e99c4a27",
+        "chatSessionId": "sess_c9126b9c-4f6d-4a9d-a234-9a7a1d7a6260",
+        "timestamp": 1787925824374
+      },
+      {
+        "executionId": "b094a039-01e3-4d7b-87d4-483b0ead435e",
+        "chatSessionId": "sess_d6aac19b-4efe-431a-8fa7-309b3dbb50ac",
+        "timestamp": 1787954553944
+      },
+      {
+        "executionId": "b094a039-01e3-4d7b-87d4-483b0ead435e",
+        "chatSessionId": "sess_d6aac19b-4efe-431a-8fa7-309b3dbb50ac",
+        "timestamp": 1787954686778
+      }
+    ],
+    "6.3 Implement `FocusTimer.start()`, `stop()`, `_tick()`, and `_render()`": [
+      {
+        "executionId": "0ed3dbdc-cd27-434b-975c-da47e99c4a27",
+        "chatSessionId": "sess_c9126b9c-4f6d-4a9d-a234-9a7a1d7a6260",
+        "timestamp": 1787925824430
+      },
+      {
+        "executionId": "b094a039-01e3-4d7b-87d4-483b0ead435e",
+        "chatSessionId": "sess_d6aac19b-4efe-431a-8fa7-309b3dbb50ac",
+        "timestamp": 1787954698032
+      },
+      {
+        "executionId": "b094a039-01e3-4d7b-87d4-483b0ead435e",
+        "chatSessionId": "sess_d6aac19b-4efe-431a-8fa7-309b3dbb50ac",
+        "timestamp": 1787954848556
+      }
+    ],
+    "6.4 Implement `FocusTimer.reset()` and `saveDuration(min)`": [
+      {
+        "executionId": "0ed3dbdc-cd27-434b-975c-da47e99c4a27",
+        "chatSessionId": "sess_c9126b9c-4f6d-4a9d-a234-9a7a1d7a6260",
+        "timestamp": 1787925824490
+      },
+      {
+        "executionId": "b094a039-01e3-4d7b-87d4-483b0ead435e",
+        "chatSessionId": "sess_d6aac19b-4efe-431a-8fa7-309b3dbb50ac",
+        "timestamp": 1787954857600
+      },
+      {
+        "executionId": "b094a039-01e3-4d7b-87d4-483b0ead435e",
+        "chatSessionId": "sess_d6aac19b-4efe-431a-8fa7-309b3dbb50ac",
+        "timestamp": 1787955292500
+      }
+    ],
+    "7.1 Implement `TaskManager._validate()` and `_createTask()`": [
+      {
+        "executionId": "0ed3dbdc-cd27-434b-975c-da47e99c4a27",
+        "chatSessionId": "sess_c9126b9c-4f6d-4a9d-a234-9a7a1d7a6260",
+        "timestamp": 1787925824549
+      },
+      {
+        "executionId": "b094a039-01e3-4d7b-87d4-483b0ead435e",
+        "chatSessionId": "sess_d6aac19b-4efe-431a-8fa7-309b3dbb50ac",
+        "timestamp": 1787954858919
+      },
+      {
+        "executionId": "b094a039-01e3-4d7b-87d4-483b0ead435e",
+        "chatSessionId": "sess_d6aac19b-4efe-431a-8fa7-309b3dbb50ac",
+        "timestamp": 1787955293106
+      }
+    ],
+    "7.3 Implement `TaskManager.addTask()`, `deleteTask()`, and `toggleComplete()`": [
+      {
+        "executionId": "0ed3dbdc-cd27-434b-975c-da47e99c4a27",
+        "chatSessionId": "sess_c9126b9c-4f6d-4a9d-a234-9a7a1d7a6260",
+        "timestamp": 1787925824621
+      },
+      {
+        "executionId": "b094a039-01e3-4d7b-87d4-483b0ead435e",
+        "chatSessionId": "sess_d6aac19b-4efe-431a-8fa7-309b3dbb50ac",
+        "timestamp": 1787955300582
+      },
+      {
+        "executionId": "b094a039-01e3-4d7b-87d4-483b0ead435e",
+        "chatSessionId": "sess_d6aac19b-4efe-431a-8fa7-309b3dbb50ac",
+        "timestamp": 1787955447000
+      }
+    ],
+    "7.7 Implement `TaskManager.editTask()` with single-edit-mode guard": [
+      {
+        "executionId": "0ed3dbdc-cd27-434b-975c-da47e99c4a27",
+        "chatSessionId": "sess_c9126b9c-4f6d-4a9d-a234-9a7a1d7a6260",
+        "timestamp": 1787925824692
+      },
+      {
+        "executionId": "b094a039-01e3-4d7b-87d4-483b0ead435e",
+        "chatSessionId": "sess_d6aac19b-4efe-431a-8fa7-309b3dbb50ac",
+        "timestamp": 1787955456321
+      },
+      {
+        "executionId": "b094a039-01e3-4d7b-87d4-483b0ead435e",
+        "chatSessionId": "sess_d6aac19b-4efe-431a-8fa7-309b3dbb50ac",
+        "timestamp": 1787955957673
+      }
+    ],
+    "7.9 Implement `TaskManager.sort()`, `render()`, `_saveAndRender()`, and `init()`": [
+      {
+        "executionId": "0ed3dbdc-cd27-434b-975c-da47e99c4a27",
+        "chatSessionId": "sess_c9126b9c-4f6d-4a9d-a234-9a7a1d7a6260",
+        "timestamp": 1787925824746
+      },
+      {
+        "executionId": "b094a039-01e3-4d7b-87d4-483b0ead435e",
+        "chatSessionId": "sess_d6aac19b-4efe-431a-8fa7-309b3dbb50ac",
+        "timestamp": 1787955967064
+      }
+    ],
+    "8. Checkpoint — FocusTimer and TaskManager": [
+      {
+        "executionId": "0ed3dbdc-cd27-434b-975c-da47e99c4a27",
+        "chatSessionId": "sess_c9126b9c-4f6d-4a9d-a234-9a7a1d7a6260",
+        "timestamp": 1787925824844
+      }
+    ],
+    "9.1 Implement `QuickLinks._validate()` and `_createLink()`": [
+      {
+        "executionId": "0ed3dbdc-cd27-434b-975c-da47e99c4a27",
+        "chatSessionId": "sess_c9126b9c-4f6d-4a9d-a234-9a7a1d7a6260",
+        "timestamp": 1787925824892
+      },
+      {
+        "executionId": "b094a039-01e3-4d7b-87d4-483b0ead435e",
+        "chatSessionId": "sess_d6aac19b-4efe-431a-8fa7-309b3dbb50ac",
+        "timestamp": 1787955301580
+      },
+      {
+        "executionId": "b094a039-01e3-4d7b-87d4-483b0ead435e",
+        "chatSessionId": "sess_d6aac19b-4efe-431a-8fa7-309b3dbb50ac",
+        "timestamp": 1787955447974
+      }
+    ],
+    "9.3 Implement `QuickLinks.addLink()`, `deleteLink()`, `render()`, `_saveAndRender()`, and `init()`": [
+      {
+        "executionId": "0ed3dbdc-cd27-434b-975c-da47e99c4a27",
+        "chatSessionId": "sess_c9126b9c-4f6d-4a9d-a234-9a7a1d7a6260",
+        "timestamp": 1787925824944
+      },
+      {
+        "executionId": "b094a039-01e3-4d7b-87d4-483b0ead435e",
+        "chatSessionId": "sess_d6aac19b-4efe-431a-8fa7-309b3dbb50ac",
+        "timestamp": 1787955457197
+      },
+      {
+        "executionId": "b094a039-01e3-4d7b-87d4-483b0ead435e",
+        "chatSessionId": "sess_d6aac19b-4efe-431a-8fa7-309b3dbb50ac",
+        "timestamp": 1787955958826
+      }
+    ],
+    "10.1 Implement the top-level `init()` function and module initialization order": [
+      {
+        "executionId": "0ed3dbdc-cd27-434b-975c-da47e99c4a27",
+        "chatSessionId": "sess_c9126b9c-4f6d-4a9d-a234-9a7a1d7a6260",
+        "timestamp": 1787925825008
+      },
+      {
+        "executionId": "b094a039-01e3-4d7b-87d4-483b0ead435e",
+        "chatSessionId": "sess_d6aac19b-4efe-431a-8fa7-309b3dbb50ac",
+        "timestamp": 1787955967896
+      }
+    ],
+    "10.2 Add `StorageManager.init()` to preload all keys": [
+      {
+        "executionId": "0ed3dbdc-cd27-434b-975c-da47e99c4a27",
+        "chatSessionId": "sess_c9126b9c-4f6d-4a9d-a234-9a7a1d7a6260",
+        "timestamp": 1787925825076
+      }
+    ],
+    "11.1 Add missing empty-state messages and inline error rendering helpers": [
+      {
+        "executionId": "0ed3dbdc-cd27-434b-975c-da47e99c4a27",
+        "chatSessionId": "sess_c9126b9c-4f6d-4a9d-a234-9a7a1d7a6260",
+        "timestamp": 1787925825127
+      }
+    ],
+    "11.2 Validate no network requests are made at runtime": [
+      {
+        "executionId": "0ed3dbdc-cd27-434b-975c-da47e99c4a27",
+        "chatSessionId": "sess_c9126b9c-4f6d-4a9d-a234-9a7a1d7a6260",
+        "timestamp": 1787925825191
+      }
+    ],
+    "12. Final checkpoint — Ensure all tests pass": [
+      {
+        "executionId": "0ed3dbdc-cd27-434b-975c-da47e99c4a27",
+        "chatSessionId": "sess_c9126b9c-4f6d-4a9d-a234-9a7a1d7a6260",
+        "timestamp": 1787925825244
+      }
+    ],
+    "2. Implement `StorageManager`": [
+      {
+        "executionId": "b094a039-01e3-4d7b-87d4-483b0ead435e",
+        "chatSessionId": "sess_d6aac19b-4efe-431a-8fa7-309b3dbb50ac",
+        "timestamp": 1787954022406
+      }
+    ],
+    "3. Implement `ThemeController`": [
+      {
+        "executionId": "b094a039-01e3-4d7b-87d4-483b0ead435e",
+        "chatSessionId": "sess_d6aac19b-4efe-431a-8fa7-309b3dbb50ac",
+        "timestamp": 1787954398603
+      }
+    ],
+    "4. Implement `GreetingPanel`": [
+      {
+        "executionId": "b094a039-01e3-4d7b-87d4-483b0ead435e",
+        "chatSessionId": "sess_d6aac19b-4efe-431a-8fa7-309b3dbb50ac",
+        "timestamp": 1787954544742
+      }
+    ],
+    "6. Implement `FocusTimer`": [
+      {
+        "executionId": "b094a039-01e3-4d7b-87d4-483b0ead435e",
+        "chatSessionId": "sess_d6aac19b-4efe-431a-8fa7-309b3dbb50ac",
+        "timestamp": 1787955292615
+      }
+    ],
+    "9. Implement `QuickLinks`": [
+      {
+        "executionId": "b094a039-01e3-4d7b-87d4-483b0ead435e",
+        "chatSessionId": "sess_d6aac19b-4efe-431a-8fa7-309b3dbb50ac",
+        "timestamp": 1787955959045
+      }
+    ]
+  }
+}
